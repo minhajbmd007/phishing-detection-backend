@@ -1,0 +1,14 @@
+# Datasets
+data/raw/
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML models (optional but recommended)
+*.pkl
+
+# Environment files
+.env
+.venv

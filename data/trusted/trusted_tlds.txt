@@ -1,0 +1,116 @@
+# =========================
+# GOVERNMENT & OFFICIAL
+# =========================
+.gov
+.gov.in
+.gov.uk
+.gov.au
+.gov.ca
+.gov.sg
+.gov.us
+
+# =========================
+# EDUCATION & RESEARCH
+# =========================
+.edu
+.edu.in
+.ac.in
+.ac.uk
+.ac.jp
+.ac.kr
+.ac.nz
+.ac.za
+
+# =========================
+# BANKING & FINANCE
+# =========================
+.bank
+.financial
+.insurance
+.credit
+.coop
+
+# =========================
+# TRUSTED ORGANIZATIONS
+# =========================
+.org
+.int
+.un
+.who
+.nic
+
+# =========================
+# INFRASTRUCTURE & NETWORK
+# =========================
+.net
+.io
+.ai
+.cloud
+.app
+.dev
+
+# =========================
+# ENTERPRISE / CORPORATE
+# =========================
+.com
+.co
+.co.in
+.co.uk
+.co.jp
+.co.kr
+.co.au
+.co.nz
+.co.sg
+.ltd
+.inc
+.llc
+.corp
+
+# =========================
+# COUNTRY-SPECIFIC (HIGH TRUST)
+# =========================
+.in
+.uk
+.us
+.ca
+.au
+.de
+.fr
+.nl
+.ch
+.se
+.no
+.dk
+.fi
+.jp
+.kr
+.sg
+.my
+.ae
+.sa
+.qa
+
+# =========================
+# SAFE NON-PROFIT / COMMUNITY
+# =========================
+.foundation
+.charity
+.community
+.institute
+
+# =========================
+# HEALTH & MEDICAL
+# =========================
+.health
+.med
+.hospital
+.clinic
+
+# =========================
+# TECHNOLOGY PLATFORMS
+# =========================
+.tech
+.software
+.systems
+.services
+.solutions
